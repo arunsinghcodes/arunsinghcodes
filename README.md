@@ -3,7 +3,7 @@
 <a href="https://twitter.com/ImArunverto">
   <img align="left" alt="Arun's Twitter" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/twitter.svg" />
 </a>
-<a href="https://www.linkedin.com/in/arun-singh1999">
+<a href="https://www.linkedin.com/in/arunsinghcodes">
   <img align="left" alt="Arun's Linkdein" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg" />
 </a>
 <a href="https://github.com/arunsinghcodes">
