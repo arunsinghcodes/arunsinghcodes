@@ -29,7 +29,7 @@
 - 🌱 I’m explopring on full satck Development. <code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/react/react.png"></code>
 - 🤔 I’m always looking for explorer the JavaScript as much as I can.
 - 💬 Ask me about anything between Code and Community 💖
-- 📫 How to reach me:[LinkedIn - @arun-singh1999](https://www.linkedin.com/in/arunsinghcodes/)
+- 📫 How to reach me:[LinkedIn - @arunsinghcodes](https://www.linkedin.com/in/arunsinghcodes/)
 - ⚡ Fun fact: I will stay up late night to talk to folks about Inclusion and Diversity :owl:
 
 [![Twitter: ImArunverto](https://img.shields.io/twitter/follow/ImArunverto?style=social)](https://twitter.com/ImArunverto)
