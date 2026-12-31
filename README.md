@@ -62,14 +62,6 @@ I'm a Software Engineer with **5+ years of experience** building scalable web ap
 ![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat&logo=googlegemini&logoColor=white)
 ![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat&logo=openai&logoColor=white)
 
-## Selected projects
-
-| Project | What it does | Stack |
-| --- | --- | --- |
-| [Claims Intelligence Engine](https://github.com/arunsinghcodes/loreal-claims-intelligence-engine) | AI-assisted marketing claims verification with structured verdicts and human review. | React, TypeScript, NestJS, Prisma, PostgreSQL, Gemini |
-| [E-commerce Microservices Platform](https://github.com/arunsinghcodes/ecommerce-microservices-platform) | A modular backend platform exploring service boundaries and distributed systems. | Node.js, TypeScript, Microservices |
-| [CollabTrack](https://github.com/arunsinghcodes/collabtrack-frontend) | Full-stack collaboration app. | React, Node.js |
-
 ## GitHub stats
 
 <div align="center">
