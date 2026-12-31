@@ -65,10 +65,15 @@ I'm a Software Engineer with **5+ years of experience** building scalable web ap
 ## GitHub stats
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=arunsinghcodes&show_icons=true&hide_border=true&rank_icon=github&theme=transparent" alt="Arun's GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=arunsinghcodes&layout=compact&hide_border=true&theme=transparent" alt="Top languages" />
-  <br />
-  <img src="https://streak-stats.demolab.com?user=arunsinghcodes&hide_border=true&theme=transparent" alt="GitHub streak" />
+
+![GitHub followers](https://img.shields.io/github/followers/arunsinghcodes?label=Followers&style=for-the-badge&logo=github)
+![Public repositories](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Farunsinghcodes&query=%24.public_repos&label=Public%20Repos&style=for-the-badge&logo=github)
+![Profile views](https://komarev.com/ghpvc/?username=arunsinghcodes&style=for-the-badge&color=blue)
+
+<br />
+
+<img src="https://streak-stats.demolab.com?user=arunsinghcodes&hide_border=true&theme=transparent" alt="GitHub contribution streak" />
+
 </div>
 
 ---
